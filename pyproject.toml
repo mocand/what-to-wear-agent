@@ -1,0 +1,16 @@
+[project]
+name = "what-to-wear-agent"
+version = "0.1.0"
+description = "Mistral Studio agent that recommends what to wear based on the weather forecast for Lyon, France."
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.2.1,<1.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
